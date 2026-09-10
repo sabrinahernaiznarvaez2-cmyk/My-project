@@ -1,0 +1,10 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "Fetches OHLCV market data (Binance API) for charting.",
+  "type": "module",
+  "main": "src/ohlcv.js",
+  "scripts": {
+    "fetch": "node src/example.js"
+  }
+}
