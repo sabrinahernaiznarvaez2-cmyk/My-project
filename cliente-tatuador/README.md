@@ -1,0 +1,15 @@
+# Cliente: amigo tatuador
+
+Negocio de tatuajes con pocos clientes por falta de publicidad y de constancia en Instagram.
+Tiene algo de dinero, pero no mucho.
+
+**Objetivo:** usar Claude + Higgsfield para conseguirle clientes y cobrar por ello.
+
+## Archivos
+- [01-resumen.md](01-resumen.md): resumen general y paquetes de precios
+- [02-ideas.md](02-ideas.md): ideas de ads, webs, productos digitales y formas de cobrar
+- [03-cobro-por-cliente.md](03-cobro-por-cliente.md): modelo de cobro por cliente traído, en detalle
+- [04-mensajes.md](04-mensajes.md): mensajes listos para mandarle
+
+## Primer paso
+Hacerle 1 reel de muestra con una foto de su trabajo, gratis, y mandárselo.
